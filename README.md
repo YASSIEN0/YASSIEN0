@@ -13,7 +13,7 @@
 ---
 
 ### 🚀 Professional Profile
-- 🎓 **Academic:** First-year student at the Faculty of Commerce, Alexandria University.
+- 🎓 **Academic:** Student at the Faculty of Commerce, Alexandria University.
 - 🤖 **AI & Automation:** Proficient in building workflows using **Google AI Studio**, **Gemini**, and **Antigravity**.
 - 🐍 **Development:** Focus on **Python** for automation, data handling, and AI integration.
 - 🛠 **Tools:** Experienced with **Docker**, **Git**, and **Cursor** for rapid prototyping.
